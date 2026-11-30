@@ -6,8 +6,7 @@
 
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-Build%20tool-646CFF?logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-API-000000?logo=express) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
 
-<!-- Add docs/screenshots/dashboard.png, then uncomment the line below. -->
-<!-- ![Tempo task dashboard](docs/screenshots/dashboard.png) -->
+![Tempo task dashboard](docs/dashboard.png)
 
 ## About
 
@@ -43,38 +42,35 @@ I designed and developed Tempo independently, from the user interface and planni
 
 ## Screenshots
 
-<!-- Capture the screenshots described below and save them under docs/screenshots/.
-     Uncomment the relevant Markdown image lines once the files exist. -->
-
 ### Task dashboard
 
 Active tasks, effort tracking, stages and the waiting/completed task sections.
 
-<!-- ![Task dashboard](docs/screenshots/dashboard.png) -->
+![Task dashboard](docs/dashboard.png)
 
 ### Daily planning and statistics
 
 Required work for today, manually chosen future work and the estimated finish time.
 
-<!-- ![Daily workload statistics](docs/screenshots/statistics.png) -->
+![Daily workload statistics](docs/statistics.png)
 
 ### Work today
 
 Allocate a specific amount of time to a future task or its current stage.
 
-<!-- ![Work today dialog](docs/screenshots/work-today.png) -->
+![Work today dialog](docs/work-today.png)
 
 ### Calendar
 
 A calendar overview of deadlines and task statuses.
 
-<!-- ![Calendar view](docs/screenshots/calendar.png) -->
+![Calendar view](docs/calendar.png)
 
 ### Focus timer
 
 A focus session linked to a task, with controls to manage the session and record effort.
 
-<!-- ![Focus timer](docs/screenshots/focus-timer.png) -->
+![Focus timer](docs/focus-timer.png)
 
 ## Technology stack
 
@@ -133,8 +129,12 @@ Tempo/
 │   ├── HomePage.css
 │   ├── index.css
 │   └── main.jsx         # React entry point
-├── docs/                # Documentation (add this folder)
-│   └── screenshots/     # README screenshots
+├── docs/                # README screenshots
+│   ├── dashboard.png
+│   ├── statistics.png
+│   ├── work-today.png
+│   ├── calendar.png
+│   └── focus-timer.png
 └── README.md
 ```
 
